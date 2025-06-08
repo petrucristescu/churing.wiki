@@ -184,9 +184,9 @@ print (add 2 3)
 @l_bigNumber 9223372036854775807l
 
 ~(
-    print (i_age + 1)        // 31
-    print (f_pi * 2)         // 6.28318
-    print (s_greeting)       // "Hello"
-    print (l_bigNumber)      // 9223372036854775807
+    print (age + 1)        // 31
+    print (pi * 2)         // 6.28318
+    print (greeting)       // "Hello"
+    print (bigNumber)      // 9223372036854775807
 )
 ```
